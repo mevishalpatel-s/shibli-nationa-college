@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #2d5a3d ;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    color: rgb(4, 3, 3);
+
+}
+
+.container {
+    background-color: rgb(58, 57, 81);
+    padding: 25px;
+    border-radius: 10px;
+    width: 50%;
+}
+
+.container h1 {
+    text-align: center;
+    color: rgb(32, 31, 31);
+}
+
+/* For personal info section */
+
+.personal {
+    border-top: 2px solid black;
+    margin-top: 20px;
+    padding: 10px 0 10px;
+}
+
+
+.name label {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.name input {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    width: 100%;
+    margin: 10px 0 10px 0;
+
+}
+
+.gender label,
+input {
+    font-size: 1.2rem;
+    margin: 10px 0 10px 10px;
+}
+
+.gender div {
+    font-size: 1.2rem;
+    margin: 10px 0 10px 0;
+    display: inline;
+}
+
+.nation label {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.nation select {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    margin: 10px 60px 10px 0;
+   
+}
+
+
+/* For Contact me section */
+
+.address h2 {
+    border-top: 2px solid rgb(56, 56, 56);
+    padding-top: 10px;
+}
+
+.vil {
+    label {
+        display: block;
+        font-size: 1.1rem;
+        font-weight: 500;
+        margin-top: 10px;
+    }
+
+    input {
+        padding: 5px;
+        border-radius: 5px;
+        border: none;
+        width: 100%;
+        margin: 10px 0 10px 0;
+    }
+}
+
+.adr {
+    display: flex;
+    gap: 20px;
+}
+
+.adr select {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    width: 100%;
+    margin: 10px 0 10px 0;
+}
+
+
+.contact label {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.contact input {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    width: 100%;
+    margin: 10px 0 10px 0;
+}
+
+.course h2 {
+    border-top: 2px solid rgb(64, 62, 62);
+    padding: 10px 0 10px 0;
+    margin-top: 15px;
+}
+
+
+.course-info {
+    display: flex;
+    gap: 50px;
+}
+
+.course-info label {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.course-info select {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    width: 100%;
+    margin: 10px 0 10px 0;
+
+}
+
+.document label {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.document input {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    width: 100%;
+    margin: 10px 0 10px 0;
+
+
+}
+
+.button{
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+button{
+    padding: 5px;
+    width: 120px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: #262442;
+    color: rgb(0, 0, 0);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    background-color: rgb(70, 70, 148);
+    transform: translateY(-5px);
+}
+

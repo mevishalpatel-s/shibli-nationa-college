@@ -1,0 +1,145 @@
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar styles */
+.navbar {
+    background-color: #333;
+    color: white;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo styles */
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Hide checkbox */
+.menu-toggle {
+    display: none;
+}
+
+/* Hamburger icon styles */
+.menu-icon {
+    display: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.menu-icon span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 5px 0;
+    transition: all 0.3s ease;
+}
+
+/* Navigation menu styles */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-menu li a:hover {
+    color: #ffd700;
+}
+
+/* Content styles (navbar to content distance lyi) */
+.content {
+    margin-top: 80px;
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Responsive styles - Mobile */
+@media screen and (max-width: 768px) {
+    /* Show hamburger icon */
+    .menu-icon {
+        display: block;
+    }
+    
+    /* Hide menu by default on mobile */
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #333;
+        flex-direction: column;
+        gap: 0;
+        padding: 1rem 0;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    
+    /* Style for menu items on mobile */
+    .nav-menu li {
+        text-align: center;
+        padding: 0.5rem 0;
+    }
+    
+    .nav-menu li a {
+        display: block;
+        padding: 0.5rem;
+    }
+    
+    /* Show menu when checkbox is checked (hack) */
+    .menu-toggle:checked ~ .nav-menu {
+        display: flex;
+    }
+    
+    /* Animate hamburger to X when open */
+    .menu-toggle:checked + .menu-icon span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+    
+    .menu-toggle:checked + .menu-icon span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .menu-toggle:checked + .menu-icon span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+}
+
+/* Small phones lyi */
+@media screen and (max-width: 480px) {
+    .nav-menu {
+        padding: 0.5rem 0;
+    }
+    
+    .nav-menu li a {
+        font-size: 0.9rem;
+    }
+}

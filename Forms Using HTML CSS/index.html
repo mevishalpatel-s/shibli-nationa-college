@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Registration Form</h1>
+        <form>
+
+            <!-- Personal Information -->
+
+            <div class="personal">
+                <h2>Personal Information</h2>
+                <div class="name">
+                    <div class="username">
+                        <label for="first">First Name: </label>
+                        <input type="text" name="firstname" id="first" placeholder="Enter first name" required>
+                        <label for="last">Last Name: </label>
+                        <input type="text" name="lastname" id="last" placeholder="Enter last name">
+                    </div>
+
+                    <div class="fname">
+                        <label for="fname">Father Name: </label>
+                        <input type="text" name="fathername" id="fname" placeholder="Enter your father name" required>
+                        <label for="mname">Mother Name: </label>
+                        <input type="text" name="mothername" id="mname" placeholder="Enter your father name" required>
+                    </div>
+
+                    <div class="dob">
+                        <label for="dob">Date Of Birth: </label>
+                        <input type="date" name="dob" id="dob" required>
+                    </div>
+                </div>
+
+                <div class="gender">
+                    <div>Gender:</div>
+                    <label for="male">Male </label>
+                    <input type="radio" name="gender" id="male" value="male" required>
+                    <label for="female">Female </label>
+                    <input type="radio" name="gender" id="female" value="female" required>
+                    <label for="other">Other </label>
+                    <input type="radio" name="gender" id="other" value="other" required>
+                </div>
+                <div class="nation">
+                    <label for="category">Category: </label>
+                    <select name="category" id="category">
+                        <option value="sc/st">SC/ST</option>
+                        <option value="Genral">General</option>
+                        <option value="OBC">OBC</option>
+                    </select>
+                    <label for="religion">Religion: </label>
+                    <select name="relegion" id="relegion">
+                        <option value="hindu">Hindu </option>
+                        <option value="muslim">Muslim</option>
+                        <option value="christian">Christian</option>
+                        <option value="sikh">Sikh</option>
+                    </select>
+                    <label for="nationality">Nationality: </label>
+                    <select name="nationality" id="nationality">
+                        <option value="indian">Indian</option>
+                        <option value="American">American</option>
+                        <option value="Pakistani">Pakistani</option>
+                        <option value="Afganistani">Afganistani</option>
+                        <option value="bangladeshi">Bangladeshi</option>
+                    </select>
+                </div>
+
+
+            </div>
+
+            <!-- Contact Me  -->
+
+            <div class="address">
+                <h2>Contact Me </h2>
+                <div class="vil">
+                    <label for="houseno">House Number/Landmark: </label>
+                    <input type="number" name="houseno" id="houseno" required placeholder="House Number / Landmark">
+                    <label for="address">Village / City / Town: </label>
+                    <input type="text" name="city" id="address" placeholder="Village / City / Town" required>
+                    <div class="adr">
+                        <div>
+                            <label for="dist">District: </label>
+                            <select name="district" id="dist" required>
+                                <option value="Azamgarh">Azamgarh</option>
+                                <option value="Prayagraj">Prayagraj</option>
+                                <option value="Varanasi">Varanasi</option>
+                                <option value="Mau">Mau</option>
+                                <option value="Kanpur">Kanpur</option>
+                                <option value="Lucknow">Lucknow</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="state">State: </label>
+                            <select name="state" id="state" required>
+                                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Goa">Goa</option>
+                                <option value="Mumbai">Mumbai</option>
+                                <option value="Panjab">Panjab</option>
+                                <option value="Gujrat">Gujrat</option>
+                                <option value="Bihar">Bihar</option>
+
+                            </select>
+                        </div>
+                        <div>
+                            <label for="pin">Pin-code:</label>
+                            <input type="number" id="pin" name="pincode">
+                        </div>
+                    </div>
+                    <div class="contact">
+                        <label for="phone">Mobile Number: </label>
+                        <input type="tel" id="phone" name="mobile-number" required>
+                        <label for="email">Email ID: </label>
+                        <input type="email" name="email" id="email" required>
+
+                    </div>
+                </div>
+
+
+            </div>
+
+            <!-- Course -->
+            <div class="course">
+                <h2>Course Information</h2>
+            </div>
+
+            <div class="course-info">
+                <div>
+                    <label for="course">Course: </label>
+                    <select name="course" id="course" required>
+                        <option value="B.A.">Bachelor Of Arts</option>
+                        <option value="B.Sc.">Bachelor Of Science</option>
+                        <option value="B.Tech.">Bachelor Of Techology</option>
+                        <option value="B.Com.">Bachelor Of Commerce</option>
+                        <option value="B.Ed.">Bachelor Of Education</option>
+                    </select>
+                </div>
+                <div class="subject">
+                    <label for="Subject">Subject: </label>
+                    <select name="Year" id="sem" required>
+                        <option value="maths">Mathematics</option>
+                        <option value="physics">Physics</option>
+                        <option value="chemistry">Chemistry</option>
+                        <option value="Computer-Science">Computer Science</option>
+                        <option value="Geography">Geography</option>
+                        <option value="History">History</option>
+                        <option value="Economics">Economics</option>
+                        <option value="Education">Education</option>
+                        <option value="statics">statics</option>
+                        <option value="Hindi">Hindi</option>
+                        <option value="Urdu">Urdu</option>
+                        <option value="English">English</option>
+                    </select>
+                    <label for="Subject">Subject: </label>
+                    <select name="Year" id="sem" required>
+                        <option value="maths">Mathematics</option>
+                        <option value="physics">Physics</option>
+                        <option value="chemistry">Chemistry</option>
+                        <option value="Computer-Science">Computer Science</option>
+                        <option value="Geography">Geography</option>
+                        <option value="History">History</option>
+                        <option value="Economics">Economics</option>
+                        <option value="Education">Education</option>
+                        <option value="statics">statics</option>
+                        <option value="Hindi">Hindi</option>
+                        <option value="Urdu">Urdu</option>
+                        <option value="English">English</option>
+                    </select>
+                    <label for="Subject">Subject: </label>
+                    <select name="Year" id="sem" required>
+                        <option value="maths">Mathematics</option>
+                        <option value="physics">Physics</option>
+                        <option value="chemistry">Chemistry</option>
+                        <option value="Computer-Science">Computer Science</option>
+                        <option value="Geography">Geography</option>
+                        <option value="History">History</option>
+                        <option value="Economics">Economics</option>
+                        <option value="Education">Education</option>
+                        <option value="statics">statics</option>
+                        <option value="Hindi">Hindi</option>
+                        <option value="Urdu">Urdu</option>
+                        <option value="English">English</option>
+                    </select>
+
+                </div>
+            </div>
+
+            <div class="documents">
+                <label for="adhaar">Adhaar Card: </label>
+                <input type="number" id="adhaar" name="adhaarcard" required>
+                <label for="apaar">Apaar ID: </label>
+                <input type="number" name="apaarid" id="apaar" required>
+            </div>
+
+            <!-- Submit/ Reset -->
+             <div class="button">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset Form</button>
+            </div>
+
+    </div>
+    </div>
+    </form>
+    </div>
+
+</body>
+
+</html>
